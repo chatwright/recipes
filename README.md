@@ -125,6 +125,6 @@ An independent open-source project developed by [Sneat.co](https://sneat.co).
 
 ## Spec-first
 
-Chatwright is developed spec-first with [SpecScore](https://specscore.md/) —
+Chatwright is developed spec-first with [SpecScore](https://specscore.org/) —
 product specs live in the [standard repository](https://github.com/chatwright/chatwright);
 this repository's own specs live under [`spec/`](spec/README.md).
